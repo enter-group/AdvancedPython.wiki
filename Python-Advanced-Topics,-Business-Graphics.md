@@ -1,7 +1,7 @@
 # Business Graphics
 
 In this chapter we include some business graphics to our GDP model.
-Business graphics allows us to visualize the data better.åç
+Business graphics allows us to visualize the data better.
 
 For this purpose we make use of the package Apache-echarts. Echarts is a package implemented in Java Script which allows sophisticated business graphics such as bar charts, line charts, pie charts, geo maps etc.
 
