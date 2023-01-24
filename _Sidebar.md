@@ -1,3 +1,10 @@
 # Python advanced topics course
 ## [HOME](https://github.com/enter-group/AdvancedPython/wiki)
-##[language-features](https://github.com/enter-group/AdvancedPython/wiki/Python-Advanced-Topics,-Language-features)
+## [language-features](https://github.com/enter-group/AdvancedPython/wiki/Python-Advanced-Topics,-Language-features)
+## [positional and keyword args](https://github.com/micha-shepher/advtopics/wiki/Python-advanced-topics,-positional-and-keyword-arguments)
+## [containers, types, decorators](https://github.com/micha-shepher/advtopics/wiki/Python-Advanced-Topics,-Containers,-Types,-Docstrings,-Decorators)
+## [data mining](https://github.com/micha-shepher/advtopics/wiki/Python-Advanced-Topics,-data-mining)
+## [webapps](https://github.com/micha-shepher/advtopics/wiki/Python-Advanced-Topics,-webapps)
+## [RestAPI](https://github.com/micha-shepher/advtopics/wiki/Django-Rest-API)
+## [Business Graphics](https://github.com/micha-shepher/advtopics/wiki/Python-Advanced-Topics,-business-graphics)
+## [Pet Project GDP](https://github.com/micha-shepher/advtopics/wiki/DJANGO-pet-project)
