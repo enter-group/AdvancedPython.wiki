@@ -35,11 +35,11 @@ TypeError: 'tuple' object does not support item assignment
 
 Mutable objects:
 * List - [obj1, obj2, obj3, ....]
-* Dict - {key1: obj1, key2: obj2, ....]
+* Dict - {key1: obj1, key2: obj2, ....}
 * Set - {obj1, obj2, ....}
 
 Immutable objects:
-* Tuple - [obj1, obj2, ....]
+* Tuple - (obj1, obj2, ....)
 
 Notice, that the objects within any object can be either mutable or immutable, for example:
 
