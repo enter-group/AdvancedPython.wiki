@@ -1,11 +1,4 @@
-[Skip to content](https://github.com/micha-shepher/advtopics/wiki/DJANGO-pet-project/_edit#start-of-content)
-Search or jump to…
-[Pull requests](https://github.com/pulls)
-[Issues](https://github.com/issues)
-[Codespaces](https://github.com/codespaces)
-[Marketplace](https://github.com/marketplace)
-[Explore](https://github.com/explore)
- 
+
 @[micha-shepher](https://github.com/micha-shepher) 
 micha-shepher
 /
