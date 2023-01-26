@@ -1,24 +1,5 @@
 
-@[micha-shepher](https://github.com/micha-shepher) 
-micha-shepher
-/
-[advtopics](https://github.com/micha-shepher/advtopics)
-Public
-Cannot fork because you own this repository and are not a member of any organizations.
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Editing DJANGO pet project
-DJANGO pet project
-    
-Edit mode: 
-Markdown
+
 # Pet project
 
 In this project we want to create an webapp using the Django Frameworks and Django rest framework.
