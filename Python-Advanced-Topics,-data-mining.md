@@ -75,7 +75,7 @@ import requests
 
 class GDP:
     def __init__(self)
-        self.url = 'https://countryeconomy/gdp'
+        self.url = 'https://countryeconomy.com/gdp'
 
     def get_stuff(self):
         r = requests.get(self.url)
