@@ -258,7 +258,7 @@ Dick is drinking now its share. Must eat more grass tomorrow.
 After fixing the code in organism.py (above) run the following unit test.
 It must run without error.
 ```python
-rom unittest import TestCase
+from unittest import TestCase
 
 from chapter2.organism import Human
 
