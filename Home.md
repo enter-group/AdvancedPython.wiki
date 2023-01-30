@@ -1,5 +1,5 @@
 # Advanced Topics in Python
-## intro
+## Intro
 
 Python is essentially a multipurpose programming language.
 To be precise, it is two languages;
