@@ -48,7 +48,7 @@ class GetGdp:
         """pop up the table in your favorite browser"""
         with open('/tmp/gdp.html', 'w') as f:
              f.write(table)
-        webbrowser.open_with_tab('/tmp/gdp.html')
+        webbrowser.open_new_tab('/tmp/gdp.html')
 ```
 
 ## Exercise:
