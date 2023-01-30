@@ -27,7 +27,7 @@ Example:
 ```python
 from collections import namedtuple
 
-LapTop = namedtuple('laptop', 'make', 'price', 'weight')
+LapTop = namedtuple('laptop', ('make', 'price', 'weight'))
 
 my_imac = LapTop('Apple', '1000', '1.1')
 
